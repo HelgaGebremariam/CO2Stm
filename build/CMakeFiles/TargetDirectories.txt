@@ -1,0 +1,3 @@
+/home/olga/D/Solutions/c02stm/build/CMakeFiles/nucleo_f411re_app.elf.dir
+/home/olga/D/Solutions/c02stm/build/CMakeFiles/edit_cache.dir
+/home/olga/D/Solutions/c02stm/build/CMakeFiles/rebuild_cache.dir

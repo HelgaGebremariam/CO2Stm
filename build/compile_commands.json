@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/olga/D/Solutions/c02stm/build",
+  "command": "/usr/bin/gcc -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/olga/D/Solutions/c02stm/Core/Inc -I/home/olga/D/Solutions/c02stm/Drivers/STM32F4xx_HAL_Driver/Inc -I/home/olga/D/Solutions/c02stm/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/olga/D/Solutions/c02stm/Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/olga/D/Solutions/c02stm/Drivers/CMSIS/Include -g -std=gnu11 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -ffunction-sections -fdata-sections \"\\$$<0:-fno-exceptions\" -fno-rtti \"-fno-threadsafe-statics>\" \"\\$$<1:-O0\" \"-g3>\" \"\\$$<0:-O2\" \"-g0>\" -o CMakeFiles/nucleo_f411re_app.elf.dir/Core/Src/main.c.o -c /home/olga/D/Solutions/c02stm/Core/Src/main.c",
+  "file": "/home/olga/D/Solutions/c02stm/Core/Src/main.c",
+  "output": "CMakeFiles/nucleo_f411re_app.elf.dir/Core/Src/main.c.o"
+},
+{
+  "directory": "/home/olga/D/Solutions/c02stm/build",
+  "command": "/usr/bin/gcc -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/olga/D/Solutions/c02stm/Core/Inc -I/home/olga/D/Solutions/c02stm/Drivers/STM32F4xx_HAL_Driver/Inc -I/home/olga/D/Solutions/c02stm/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/olga/D/Solutions/c02stm/Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/olga/D/Solutions/c02stm/Drivers/CMSIS/Include -g -std=gnu11 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -ffunction-sections -fdata-sections \"\\$$<0:-fno-exceptions\" -fno-rtti \"-fno-threadsafe-statics>\" \"\\$$<1:-O0\" \"-g3>\" \"\\$$<0:-O2\" \"-g0>\" -o CMakeFiles/nucleo_f411re_app.elf.dir/Core/Src/stm32f4xx_hal_msp.c.o -c /home/olga/D/Solutions/c02stm/Core/Src/stm32f4xx_hal_msp.c",
+  "file": "/home/olga/D/Solutions/c02stm/Core/Src/stm32f4xx_hal_msp.c",
+  "output": "CMakeFiles/nucleo_f411re_app.elf.dir/Core/Src/stm32f4xx_hal_msp.c.o"
+},
+{
+  "directory": "/home/olga/D/Solutions/c02stm/build",
+  "command": "/usr/bin/gcc -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/olga/D/Solutions/c02stm/Core/Inc -I/home/olga/D/Solutions/c02stm/Drivers/STM32F4xx_HAL_Driver/Inc -I/home/olga/D/Solutions/c02stm/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/olga/D/Solutions/c02stm/Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/olga/D/Solutions/c02stm/Drivers/CMSIS/Include -g -std=gnu11 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -ffunction-sections -fdata-sections \"\\$$<0:-fno-exceptions\" -fno-rtti \"-fno-threadsafe-statics>\" \"\\$$<1:-O0\" \"-g3>\" \"\\$$<0:-O2\" \"-g0>\" -o CMakeFiles/nucleo_f411re_app.elf.dir/Core/Src/stm32f4xx_it.c.o -c /home/olga/D/Solutions/c02stm/Core/Src/stm32f4xx_it.c",
+  "file": "/home/olga/D/Solutions/c02stm/Core/Src/stm32f4xx_it.c",
+  "output": "CMakeFiles/nucleo_f411re_app.elf.dir/Core/Src/stm32f4xx_it.c.o"
+},
+{
+  "directory": "/home/olga/D/Solutions/c02stm/build",
+  "command": "/usr/bin/gcc -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/olga/D/Solutions/c02stm/Core/Inc -I/home/olga/D/Solutions/c02stm/Drivers/STM32F4xx_HAL_Driver/Inc -I/home/olga/D/Solutions/c02stm/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/olga/D/Solutions/c02stm/Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/olga/D/Solutions/c02stm/Drivers/CMSIS/Include -g -std=gnu11 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -ffunction-sections -fdata-sections \"\\$$<0:-fno-exceptions\" -fno-rtti \"-fno-threadsafe-statics>\" \"\\$$<1:-O0\" \"-g3>\" \"\\$$<0:-O2\" \"-g0>\" -o CMakeFiles/nucleo_f411re_app.elf.dir/Core/Src/system_stm32f4xx.c.o -c /home/olga/D/Solutions/c02stm/Core/Src/system_stm32f4xx.c",
+  "file": "/home/olga/D/Solutions/c02stm/Core/Src/system_stm32f4xx.c",
+  "output": "CMakeFiles/nucleo_f411re_app.elf.dir/Core/Src/system_stm32f4xx.c.o"
+},
+{
+  "directory": "/home/olga/D/Solutions/c02stm/build",
+  "command": "/usr/bin/gcc -DSTM32F411xE -DUSE_HAL_DRIVER -I/home/olga/D/Solutions/c02stm/Core/Inc -I/home/olga/D/Solutions/c02stm/Drivers/STM32F4xx_HAL_Driver/Inc -I/home/olga/D/Solutions/c02stm/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/olga/D/Solutions/c02stm/Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/olga/D/Solutions/c02stm/Drivers/CMSIS/Include -g -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wextra -ffunction-sections -fdata-sections \"\\$$<0:-fno-exceptions\" -fno-rtti \"-fno-threadsafe-statics>\" \"\\$$<1:-O0\" \"-g3>\" \"\\$$<0:-O2\" \"-g0>\" -o CMakeFiles/nucleo_f411re_app.elf.dir/startup_stm32f411xe.s.o -c /home/olga/D/Solutions/c02stm/startup_stm32f411xe.s",
+  "file": "/home/olga/D/Solutions/c02stm/startup_stm32f411xe.s",
+  "output": "CMakeFiles/nucleo_f411re_app.elf.dir/startup_stm32f411xe.s.o"
+}
+]
